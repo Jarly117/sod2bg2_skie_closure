@@ -1,5 +1,13 @@
+// main game support
+@1 = ~This mod supports BG2EE and EET only.
+BG2EE is the supported, tested target. EET should work, but has not been tested.
+
+Classic BG2 is not supported because Siege of Dragonspear is part of the Enhanced Edition continuity.
+BG1, BG1EE, IWD, IWDEE, PST, and PSTEE are not applicable.~
+
+
 // mod conflict
-@1 = ~Skie: The Cost of One Girl's Soul (SkieCost) is already installed. sod2bg2_skie_closure cannot be installed alongside it.~
+@2 = ~Skie: The Cost of One Girl's Soul (SkieCost) is already installed. SoD to BG2: Skie Closure cannot be installed alongside it.~
 
 
 // soultaker dagger description (name stays original: Soultaker Dagger)
@@ -131,7 +139,7 @@ If the right person can be reached, you'll be approached. It will not be immedia
 @2124 = ~Safely. And with the urgency it deserves.~
 @2125 = ~It will be done. I will return with word.~
 
-// courier's 2st dialogue
+// courier's 2nd dialogue
 @2200 = ~I bring word, as promised.~
 @2201 = ~The delivery was made without incident.
 The blade reached Baldur's Gate. The situation has been resolved.~
