@@ -1,10 +1,17 @@
 BACKUP ~sod2bg2_skie_closure/backup~
 AUTHOR ~domingo, ChatGPT~
-VERSION ~0.9 beta~
+VERSION ~0.9.1 beta~
 
 LANGUAGE ~English~ ~english~ ~sod2bg2_skie_closure/tra/english.tra~
 
 BEGIN ~SoD to BG2: Skie Closure~
+
+// BG2EE is the primary supported and tested target.
+// EET should work, but has not been tested.
+// Classic BG2 is not supported because Siege of Dragonspear is part of the Enhanced Edition continuity.
+// BG1, BG1EE, IWD, IWDEE, PST, and PSTEE are not applicable.
+REQUIRE_PREDICATE GAME_IS ~bg2ee eet~ @1
+
 
 // mod conflict: Skie: The Cost of One Girl's Soul (SkieCost)
 REQUIRE_PREDICATE !(
@@ -14,7 +21,7 @@ REQUIRE_PREDICATE !(
  OR MOD_IS_INSTALLED ~SKIECOST/SKIECOST.TP2~ 3
  OR MOD_IS_INSTALLED ~SKIECOST/SKIECOST.TP2~ 4
  OR MOD_IS_INSTALLED ~SKIECOST/SKIECOST.TP2~ 5
-) @1
+) @2
 
 // ---------------------------------------------------------------------
 // 2 variables:
